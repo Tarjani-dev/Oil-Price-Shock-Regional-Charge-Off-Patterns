@@ -1,5 +1,4 @@
-# Oil Price Shock and Regional Volatility: A 2012–2015 Analysis
-
+# Oil Price Shock and Regional Charge-Off Patterns (2012–2015)
 
 **Did borrowers in oil-producing U.S. states default on loans at a different rate than borrowers elsewhere after the 2014 oil price decline — and if so, what might explain it?**
 
